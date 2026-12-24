@@ -1,6 +1,6 @@
 # Cek Paket TV (Android)
 
-Aplikasi Android modern berbasis **Jetpack Compose + Material 3** untuk mengecek status & paket aktif **Nex Parabola** dan **K-Vision**.
+Aplikasi Android modern berbasis **Jetpack Compose + Material 3** untuk mengecek status & paket aktif **Nex Parabola** dan **K-Vision** (diporting langsung dari `main_2.rs`).
 
 ## Fitur Utama
 - **Deteksi Otomatis (Auto)**: ID 16 digit angka dicek ke Nex Parabola terlebih dahulu, lalu otomatis fallback ke K-Vision jika tidak ditemukan.

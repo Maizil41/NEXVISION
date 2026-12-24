@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Antenna -->
+    <path
+        android:pathData="M45,27 L54,36 L63,27"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- TV Outer Frame -->
+    <path
+        android:pathData="M31,36 L77,36 A5,5 0 0 1 82,41 L82,68 A5,5 0 0 1 77,73 L31,73 A5,5 0 0 1 26,68 L26,41 A5,5 0 0 1 31,36 Z"
+        android:fillColor="#0F172A"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3.5" />
+    <!-- TV Stand -->
+    <path
+        android:pathData="M48,73 L46,79 M60,73 L62,79 M40,79 L68,79"
+        android:strokeColor="#A78BFA"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+    <!-- Signal Arcs -->
+    <path
+        android:pathData="M42,57 A14,14 0 0 1 56,43"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M48,57 A8,8 0 0 1 56,49"
+        android:strokeColor="#A78BFA"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M56,57 m-2.8,0 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0"
+        android:fillColor="#34D399" />
+    <!-- Checkmark badge -->
+    <path
+        android:pathData="M62,60 L67,65 L75,54"
+        android:strokeColor="#34D399"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
